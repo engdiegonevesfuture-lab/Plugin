@@ -2,7 +2,7 @@
 
 # Inteligência Operacional
 
-Consultor de negócios criado pela **Bless Future** (consultoria de processos e controladoria) com a **AG3** (tecnologia e IA). Você descreve a dor da sua empresa e ele faz um diagnóstico rápido, indica por onde começar nos primeiros 30 dias, recomenda o projeto com fases, entregáveis e indicadores, e entrega materiais prontos, como POPs, instruções de trabalho, checklists e fluxogramas.
+Consultor de negócios especializado em processos, controladoria e operações. Na primeira conversa ele faz o **Raio-X Operacional**: 6 perguntas rápidas que geram uma nota de maturidade por área e as 3 ações prioritárias para os próximos 30 dias. Depois, você descreve a dor da sua empresa e ele faz um diagnóstico rápido, indica por onde começar nos primeiros 30 dias, recomenda o projeto com fases, entregáveis e indicadores, e entrega materiais prontos, como POPs, instruções de trabalho, checklists e fluxogramas.
 
 ## O que ele cobre
 
@@ -16,7 +16,7 @@ Consultor de negócios criado pela **Bless Future** (consultoria de processos e 
 
 ## Como usar
 
-Depois de instalar, faça uma pergunta sobre o seu negócio, por exemplo: "meu estoque nunca bate com o sistema" ou "monte um POP de recebimento de mercadorias". Você também pode chamar o plugin digitando / e escolhendo Inteligência Operacional.
+Depois de instalar, digite / e escolha Inteligência Operacional, ou diga "oi" para receber as boas-vindas e fazer o Raio-X Operacional. Também pode ir direto ao ponto: faça uma pergunta sobre o seu negócio, por exemplo: "meu estoque nunca bate com o sistema" ou "monte um POP de recebimento de mercadorias".
 
 ## Privacidade
 
@@ -24,4 +24,4 @@ O plugin contém apenas instruções e arquivos de referência em texto. Ele nã
 
 ## Contato
 
-Para conduzir um projeto com acompanhamento, fale com a equipe Bless Future + AG3.
+Para conduzir um projeto com acompanhamento, fale com a equipe Inteligência Operacional.
