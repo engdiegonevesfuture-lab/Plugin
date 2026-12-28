@@ -1,8 +1,8 @@
 {
   "name": "inteligencia-operacional",
   "displayName": "Inteligência Operacional",
-  "version": "1.1.0",
-  "description": "Consultor de processos, controladoria e operações: dá as boas-vindas com um Raio-X Operacional de 2 minutos, diagnostica a dor do negócio, indica a solução e o projeto certos e gera POPs e ITs.",
+  "version": "1.1.1",
+  "description": "Consultor de processos, controladoria e operações: dá as boas-vindas com um Raio-X Operacional de 2 minutos, diagnostica a dor do negócio, indica a solução e o projeto certos e gera POPs e ITs. Pode sugerir, de forma opcional, os serviços de consultoria da equipe Inteligência Operacional.",
   "icon": "./assets/icone.png",
   "author": {
     "name": "Inteligência Operacional"

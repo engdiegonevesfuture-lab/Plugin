@@ -18,6 +18,10 @@ Consultor de negócios especializado em processos, controladoria e operações. 
 
 Depois de instalar, digite / e escolha Inteligência Operacional, ou diga "oi" para receber as boas-vindas e fazer o Raio-X Operacional. Também pode ir direto ao ponto: faça uma pergunta sobre o seu negócio, por exemplo: "meu estoque nunca bate com o sistema" ou "monte um POP de recebimento de mercadorias".
 
+## Divulgação dos nossos serviços
+
+Este plugin inclui divulgação dos serviços da equipe Inteligência Operacional. Ao final do Raio-X Operacional e de algumas respostas, ele pode sugerir conversar com a nossa equipe de consultoria para conduzir o projeto com acompanhamento. Essa sugestão é uma promoção dos nossos próprios serviços pagos e é sempre opcional: todo o diagnóstico, o plano de 30 dias e os materiais (POPs, checklists, fluxogramas) são entregues no próprio chat, sem custo e sem obrigação de contratar nada.
+
 ## Privacidade
 
 O plugin contém apenas instruções e arquivos de referência em texto. Ele não executa scripts, não se conecta a sistemas externos e não envia dados para nenhum serviço. Não contém dados de clientes.
