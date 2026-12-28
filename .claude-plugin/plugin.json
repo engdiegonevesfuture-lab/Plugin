@@ -1,0 +1,21 @@
+{
+  "name": "inteligencia-operacional",
+  "displayName": "Inteligência Operacional",
+  "version": "1.0.0",
+  "description": "Consultor de processos, controladoria e operações da Bless Future + AG3: diagnostica a dor do negócio, indica a solução e o projeto certos e gera POPs e ITs no padrão do método.",
+  "icon": "./assets/icone.png",
+  "author": {
+    "name": "Bless Future + AG3"
+  },
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "processos",
+    "controladoria",
+    "estoque",
+    "compras",
+    "logistica",
+    "erp",
+    "pop",
+    "consultoria"
+  ]
+}
