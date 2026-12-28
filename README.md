@@ -1,5 +1,3 @@
-![Inteligência Operacional](assets/logo.png)
-
 # Inteligência Operacional
 
 Consultor de negócios especializado em processos, controladoria e operações. Na primeira conversa ele faz o **Raio-X Operacional**: 6 perguntas rápidas que geram uma nota de maturidade por área e as 3 ações prioritárias para os próximos 30 dias. Depois, você descreve a dor da sua empresa e ele faz um diagnóstico rápido, indica por onde começar nos primeiros 30 dias, recomenda o projeto com fases, entregáveis e indicadores, e entrega materiais prontos, como POPs, instruções de trabalho, checklists e fluxogramas.
