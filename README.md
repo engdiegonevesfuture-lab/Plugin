@@ -22,7 +22,7 @@ Este plugin inclui divulgação dos serviços da equipe Inteligência Operaciona
 
 ## Privacidade
 
-O plugin contém apenas instruções e arquivos de referência em texto. Ele não executa scripts, não se conecta a sistemas externos e não envia dados para nenhum serviço. Não contém dados de clientes.
+O plugin contém apenas orientações de consultoria em texto. Ele não se conecta a outros sistemas e não envia dados a terceiros. Não contém dados de clientes.
 
 ## Contato
 

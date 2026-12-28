@@ -2,7 +2,6 @@
 
 Macrofluxo usado como ponto de partida do diagnóstico. Raias: **Administrativo** e **Operação** (ou **CD** e **Lojas**).
 
-```
 Compras → Recebimento → Armazenagem [Estoque CD] → Reposição de gôndola
                                    ↓
                           Transferências para lojas → Recebimento lojas → Armazenagem [Estoque loja]
@@ -10,7 +9,6 @@ Vendas (lojas / televendas / e-commerce) → Expedição → Entrega ou cliente 
         ├─ Entrega → Baixa da entrega (canhoto) → Contas a receber
         └─ Cliente retira na loja → Financeiro confirma pagamento → Contas a receber
 Compras/Recebimento → Contas a pagar
-```
 
 ## Subprocessos e documentos que normalmente saem dele
 | Macroetapa | Subprocessos | Documentos |
