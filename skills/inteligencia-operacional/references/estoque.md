@@ -19,7 +19,7 @@ Objetivo: manter acuracidade, organização e rastreabilidade do estoque.
 - **Ponto de reposição:** definir estoque mínimo e máximo por produto e empresa; alertas quando atingir o mínimo.
 
 ## 3. Abastecimento e transferências internas
-- Reposição de loja/gôndola baseada no estoque mínimo configurado.
+- Reposição de loja/gôndola baseada no estoque mínimo definido.
 - Transferências pelo coletor (rápido) ou manual no ERP; documento de transferência conferido e assinado por quem recebe.
 
 ## 4. Avarias, perdas e devoluções
