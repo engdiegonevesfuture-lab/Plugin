@@ -25,7 +25,7 @@ Use este padrão sempre que o usuário pedir um procedimento, POP, IT, manual ou
 ## Estrutura obrigatória do corpo
 1. **Objetivo** — uma ou duas frases: o que o procedimento padroniza e qual resultado garante (acuracidade, prazo, conformidade fiscal, rastreabilidade).
 2. **Fluxograma do processo operacional** — desenho BPMN com raias por área (ex.: Cadastro Básico | Compras e Comercial | Fiscal). Ferramenta usada: Bizagi Modeler (ou similar).
-3. **Procedimento / Manual sistêmico** — passo a passo com o caminho de menus do sistema (Módulo > Tela > Aba), filtros a preencher, botões, e blocos "IMPORTANTE:" para regras críticas. Quando o fornecedor do ERP tem curso oficial, apontar o link do curso em vez de repetir tudo.
+3. **Procedimento / Manual sistêmico** — passo a passo com o caminho de menus do sistema (Módulo → Tela → Aba), filtros a preencher, botões, e blocos "IMPORTANTE:" para regras críticas. Quando o fornecedor do ERP tem curso oficial, apontar o link do curso em vez de repetir tudo.
 4. **Campos principais por responsabilidade** — tabela com três colunas:
    | Descrição da etapa/campo | Responsável por PASSAR a informação | Responsável por LANÇAR no sistema |
    Essa tabela é a assinatura do método: separa quem informa de quem executa e elimina o "não é comigo".

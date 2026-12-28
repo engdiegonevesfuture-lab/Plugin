@@ -60,7 +60,7 @@ Objetivo: manter acuracidade, organização e rastreabilidade do estoque.
 | Alta | Endereçamento fixo ou dinâmico | Agilidade e localização |
 | Alta | Saldo atualizado automaticamente após recebimento | Evita ruptura e erro de picking |
 | Alta | Layout por categoria, peso e volume; sinalização de endereços (etiqueta/QR/código de barras) | Fluxo e menos avaria |
-| Média | Contagem cíclica semanal + inventário geral trimestral | Acuracidade > 98% |
+| Média | Contagem cíclica semanal + inventário geral trimestral | Acuracidade acima de 98% |
 | Média | Coletores para movimentações | Sistema em tempo real |
 | Média | 5S diário | Padrão de organização |
 | Baixa | Curva ABC no layout; ergonomia | Produtividade e segurança |

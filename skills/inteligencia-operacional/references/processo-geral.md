@@ -20,7 +20,7 @@ Compras/Recebimento → Contas a pagar
 | Recebimento e estoque | Conferência cega, gravação da nota, armazenagem, abastecimento, transferências, avarias, inventário | POP Estoque + ITs de ajuste, transferência, perdas |
 | Comercial | Cadastro de cliente, pedido de venda/orçamento, consulta de status | POP Comercial |
 | Expedição | Romaneio/pré-carga, separação, desmembramento, faturamento, conferência, embalagem, entrega, baixa | POP Expedição + ITs |
-| Retira na loja | Senha, separação, bipagem da nota e produtos, embalagem, carimbo de retirado | IT Retira |
+| Retira na loja | Ficha de atendimento, separação, bipagem da nota e produtos, embalagem, carimbo de retirado | IT Retira |
 | Gestão | Relatórios e indicadores | IT Relatórios |
 
 ## Fluxos detalhados de referência (BPMN resumido)
@@ -28,6 +28,6 @@ Compras/Recebimento → Contas a pagar
 
 **Transferência CD → Loja:** Loja solicita → Expedição imprime transferência → Operador separa e carrega → Efetua transferência no sistema → Imprime documento → Portaria confere carregamento → Motorista entrega → Repositor da loja confere e assina.
 
-**Retira de mercadorias:** Cliente pega senha → Estoque pega a nota de retira → Separa → Bipa nota → Bipa produtos → Embala → Carimba a nota como retirada → Libera cliente.
+**Retira de mercadorias:** Cliente pega a ficha de atendimento → Estoque pega a nota de retira → Separa → Bipa nota → Bipa produtos → Embala → Carimba a nota como retirada → Libera cliente.
 
 **Separação de expedições:** Puxar no sistema as entregas do dia seguinte → Imprimir folhas de separação → Separar → Bipar produtos (conferência) → Embalar → Grampear nota na embalagem → Efetuar separação no sistema → Colocar na área de expedição.

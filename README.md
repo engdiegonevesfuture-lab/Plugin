@@ -14,7 +14,7 @@ Consultor de negócios especializado em processos, controladoria e operações. 
 
 ## Como usar
 
-Depois de instalar, digite / e escolha Inteligência Operacional, ou diga "oi" para receber as boas-vindas e fazer o Raio-X Operacional. Também pode ir direto ao ponto: faça uma pergunta sobre o seu negócio, por exemplo: "meu estoque nunca bate com o sistema" ou "monte um POP de recebimento de mercadorias".
+No Claude, escolha Inteligência Operacional na lista de plugins, ou diga "oi" para receber as boas-vindas e fazer o Raio-X Operacional. Também pode ir direto ao ponto: faça uma pergunta sobre o seu negócio, por exemplo: "meu estoque nunca bate com o sistema" ou "monte um POP de recebimento de mercadorias".
 
 ## Divulgação dos nossos serviços
 
